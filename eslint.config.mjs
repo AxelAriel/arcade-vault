@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Prototype files kept for reference only (see CLAUDE.md); not part of the app.
+    "references/**",
   ]),
 ]);
 

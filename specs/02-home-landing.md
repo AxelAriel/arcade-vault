@@ -1,6 +1,6 @@
 # SPEC 02 — Home (landing) de Arcade Vault
 
-> **Estado:** approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 01
 > **Fecha:** 2026-12-11
 > **Objetivo:** Reemplazar la ruta `/` por la landing de `references/templates/home-about/home.jsx` y mover la Biblioteca a `/biblioteca`, verificándolo con Playwright.
@@ -78,18 +78,18 @@ Exports: `FEATURES`, `ACTIVITY`, `TOP_PLAYERS`, `HOME_STATS`, `FAQS`. Los nombre
 
 ## Criterios de aceptación
 
-- [ ] `npm run lint` y `npm run build` terminan sin errores.
-- [ ] `/` muestra el hero con el título «EL ARCADE / CLÁSICO ESTÁ / DE VUELTA», los dos CTA y las 8 siluetas flotantes.
-- [ ] `/` contiene las secciones 01 (4 tarjetas de features), 02 (6 mini-cards), stats (3 bloques), 03 (7 filas de actividad y 5 del top), 04 (tarjeta de precio y 3 FAQ) y el CTA final.
-- [ ] Las secciones `.reveal` quedan sin la clase `in` hasta hacer scroll y la reciben al entrar en viewport.
-- [ ] Los 6 mini-cards enlazan a `/juegos/<id>` de `GAMES`; cada juego de `ACTIVITY` existe en `GAMES`.
-- [ ] «EXPLORAR JUEGOS», «VER TODOS LOS JUEGOS →» e «INSERTAR MONEDA →» llevan a `/biblioteca`; «CREAR CUENTA» y «EMPEZAR GRATIS →» a `/auth`; «VER SALÓN →» a `/salon`.
-- [ ] `/biblioteca` muestra las 8 tarjetas y el filtro del spec 01 sigue funcionando (buscar «caída» deja 1).
-- [ ] El Nav marca «Inicio» activo solo en `/`, y «Biblioteca» en `/biblioteca` y `/juegos/*`; «Salón de la Fama» en `/salon`.
-- [ ] Ningún enlace interno de las pantallas del spec 01 apunta a `/` con el sentido de «Biblioteca».
-- [ ] A 390 px no hay scroll horizontal en `/`, y el menú hamburguesa muestra «Inicio» y «Biblioteca».
-- [ ] Sin errores ni warnings de hidratación en la consola de `/` y `/biblioteca`.
-- [ ] Capturas de `/` (1280 px y 390 px) y de `/biblioteca` guardadas en `.playwrite-screenshots/`.
+- [x] `npm run lint` y `npm run build` terminan sin errores.
+- [x] `/` muestra el hero con el título «EL ARCADE / CLÁSICO ESTÁ / DE VUELTA», los dos CTA y las 8 siluetas flotantes.
+- [x] `/` contiene las secciones 01 (4 tarjetas de features), 02 (6 mini-cards), stats (3 bloques), 03 (7 filas de actividad y 5 del top), 04 (tarjeta de precio y 3 FAQ) y el CTA final.
+- [x] Las secciones `.reveal` quedan sin la clase `in` hasta hacer scroll y la reciben al entrar en viewport.
+- [x] Los 6 mini-cards enlazan a `/juegos/<id>` de `GAMES`; cada juego de `ACTIVITY` existe en `GAMES`.
+- [x] «EXPLORAR JUEGOS», «VER TODOS LOS JUEGOS →» e «INSERTAR MONEDA →» llevan a `/biblioteca`; «CREAR CUENTA» y «EMPEZAR GRATIS →» a `/auth`; «VER SALÓN →» a `/salon`.
+- [x] `/biblioteca` muestra las 8 tarjetas y el filtro del spec 01 sigue funcionando (buscar «caída» deja 1).
+- [x] El Nav marca «Inicio» activo solo en `/`, y «Biblioteca» en `/biblioteca` y `/juegos/*`; «Salón de la Fama» en `/salon`.
+- [x] Ningún enlace interno de las pantallas del spec 01 apunta a `/` con el sentido de «Biblioteca».
+- [x] A 390 px no hay scroll horizontal en `/`, y el menú hamburguesa muestra «Inicio» y «Biblioteca».
+- [x] Sin errores ni warnings de hidratación en la consola de `/` y `/biblioteca`.
+- [x] Capturas de `/` (1280 px y 390 px) y de `/biblioteca` guardadas en `.playwrite-screenshots/`.
 
 ## Decisiones tomadas y descartadas
 
