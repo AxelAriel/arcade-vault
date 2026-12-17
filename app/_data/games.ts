@@ -109,6 +109,17 @@ export const GAMES: Game[] = [
     best: 24,
     plays: "4.2K",
   },
+  {
+    id: "asteroides",
+    title: "ASTEROIDES",
+    short: "Sobrevive al campo de asteroides y divide cada roca.",
+    long: "Pilota tu nave con inercia por un espacio sin bordes: lo que sale por un lado reaparece por el otro. Dispara a las rocas grandes para partirlas en fragmentos cada vez más pequeños, esquiva los choques y recoge el disparo triple. Tienes tres vidas y cada nivel trae más asteroides.",
+    cat: "SHOOTER",
+    cover: "cover-asteroides",
+    color: "cyan",
+    best: 0,
+    plays: "0",
+  },
 ];
 
 export const CATS = ["TODOS", "ARCADE", "PUZZLE", "SHOOTER", "VERSUS"] as const;
